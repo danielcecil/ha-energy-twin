@@ -1,7 +1,3 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-
-# Portfolio: plaintext private projects must never be committed.
-# Only the encrypted docs/private.enc.json is published.
-private/projects.private.json

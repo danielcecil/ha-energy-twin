@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "title": "Example confidential customer deployment",
+      "kind": "fde",
+      "year": "2025",
+      "summary": "Placeholder. Real client work goes here, only in a PRIVATE repo, and is served only to people you approve in Cloudflare Access.",
+      "role": "Forward Deployed Engineer",
+      "tags": ["Client name can go here", "Internal tooling"],
+      "links": []
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio</title>
   <meta name="description" content="Forward deployed engineering and community projects.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <header class="wrap hero">
@@ -22,25 +22,18 @@
 
     <section id="grid" class="grid" aria-live="polite"></section>
 
-    <section class="vault" id="vault">
+    <section class="vault">
       <div class="vault-head">
         <span class="lock" aria-hidden="true">🔒</span>
         <div>
           <h2>More work, by invitation</h2>
-          <p>Some client and employer projects are private. If you were given a code, enter it to view them.</p>
+          <p>Some client and employer projects are confidential. If you've been given access, <a href="/private/">view the private work</a> (you'll be asked to verify your email).</p>
         </div>
       </div>
-      <form id="unlock" autocomplete="off">
-        <label class="sr" for="code">Access code</label>
-        <input id="code" type="password" placeholder="Access code" autocomplete="off" required>
-        <button type="submit">Unlock</button>
-      </form>
-      <p class="msg" id="msg" role="status"></p>
-      <button class="relock" id="relock" type="button" hidden>Hide private projects</button>
     </section>
   </main>
 
   <footer class="wrap foot"><small id="year"></small></footer>
-  <script src="app.js" type="module"></script>
+  <script src="/app.js" type="module" data-src="/projects.json"></script>
 </body>
 </html>
