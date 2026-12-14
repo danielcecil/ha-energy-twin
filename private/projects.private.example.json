@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "title": "Example confidential customer deployment",
+      "kind": "fde",
+      "year": "2025",
+      "summary": "Copy this file to private/projects.private.json (gitignored), put your real work projects in it, then run: node portfolio-tools/build-private.mjs",
+      "role": "Forward Deployed Engineer",
+      "tags": ["Client name can go here", "Internal tooling"],
+      "links": [{ "label": "Internal write-up", "url": "https://example.com/private" }]
+    }
+  ]
+}

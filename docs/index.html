@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Forward deployed engineering and community projects.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap hero">
+    <h1 id="name"></h1>
+    <p class="headline" id="headline"></p>
+    <p class="about" id="about"></p>
+    <nav class="links" id="links" aria-label="Profile links"></nav>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+
+    <section class="vault" id="vault">
+      <div class="vault-head">
+        <span class="lock" aria-hidden="true">🔒</span>
+        <div>
+          <h2>More work, by invitation</h2>
+          <p>Some client and employer projects are private. If you were given a code, enter it to view them.</p>
+        </div>
+      </div>
+      <form id="unlock" autocomplete="off">
+        <label class="sr" for="code">Access code</label>
+        <input id="code" type="password" placeholder="Access code" autocomplete="off" required>
+        <button type="submit">Unlock</button>
+      </form>
+      <p class="msg" id="msg" role="status"></p>
+      <button class="relock" id="relock" type="button" hidden>Hide private projects</button>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><small id="year"></small></footer>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
