@@ -4,36 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio</title>
-  <meta name="description" content="Forward deployed engineering and community projects.">
+  <meta name="description" content="What I'm building: forward deployed engineering and community projects.">
+  <link rel="preload" href="/fonts/Newsreader-normal-400-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <header class="wrap hero">
-    <h1 id="name"></h1>
-    <p class="headline" id="headline"></p>
-    <p class="about" id="about"></p>
-    <nav class="links" id="links" aria-label="Profile links"></nav>
-  </header>
+  <div class="wrap">
+    <div class="bar"><b id="who">Portfolio</b><span>Index <span id="year"></span></span></div>
 
-  <main class="wrap">
-    <div class="toolbar">
+    <header class="hero">
+      <div>
+        <h1 id="name">Your Name</h1>
+        <p class="about" id="about"></p>
+      </div>
+      <dl class="now" id="now"></dl>
+    </header>
+
+    <div class="idx-head">
+      <h2>Selected work <span id="count"></span></h2>
       <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
     </div>
+    <ol class="entries" id="grid" aria-live="polite"></ol>
 
-    <section id="grid" class="grid" aria-live="polite"></section>
-
-    <section class="vault">
-      <div class="vault-head">
-        <span class="lock" aria-hidden="true">🔒</span>
-        <div>
-          <h2>More work, by invitation</h2>
-          <p>Some client and employer projects are confidential. If you've been given access, <a href="/private/">view the private work</a> (you'll be asked to verify your email).</p>
-        </div>
+    <a class="redacted" href="/private/" aria-label="Private work, by invitation">
+      <span class="num"></span>
+      <span class="glyph" aria-hidden="true">⌧</span>
+      <div class="body">
+        <div class="bars" aria-hidden="true"><i style="width:62%"></i><i style="width:38%"></i></div>
+        <h3>More work, by invitation</h3>
+        <p>Some of what I build is confidential. If you've been given access, you'll be asked to confirm your email.</p>
+        <span class="arrow">Open private index →</span>
       </div>
-    </section>
-  </main>
-
-  <footer class="wrap foot"><small id="year"></small></footer>
+      <span></span>
+    </a>
+  </div>
+  <footer class="foot wrap"><span id="foot"></span><span>Set in Newsreader &amp; IBM Plex Mono</span></footer>
   <script src="/app.js" type="module" data-src="/projects.json"></script>
 </body>
 </html>
