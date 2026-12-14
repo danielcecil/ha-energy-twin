@@ -1,12 +1,15 @@
 {
   "projects": [
     {
-      "title": "Example confidential customer deployment",
+      "title": "Confidential Client",
+      "subtitle": "Placeholder: real client work lives only in your private repo",
       "kind": "fde",
       "year": "2025",
-      "summary": "Placeholder. Real client work goes here, only in a PRIVATE repo, and is served only to people you approve in Cloudflare Access.",
-      "role": "Forward Deployed Engineer",
-      "tags": ["Client name can go here", "Internal tooling"],
+      "status": "In production",
+      "challenge": "Served only to people you approve in Cloudflare Access.",
+      "solution": "Same Challenge / Solution / Result format as the public work.",
+      "result": "Name the client, the numbers and the internals here.",
+      "tags": ["Client name", "Internal tooling"],
       "links": []
     }
   ]

@@ -1,53 +1,38 @@
 {
   "profile": {
     "name": "Your Name",
-    "headline": "Forward Deployed Engineer & community builder",
-    "about": "I embed with customers to turn messy, real-world problems into working software, and I build open-source and community projects in my spare time.",
+    "kicker": "Forward deployed engineer / UK",
+    "headline": "I build software inside other people's problems.",
+    "about": "Embedded with customers, turning messy real-world systems into things that ship. Plus open-source and community projects on the side.",
+    "now": "Building Home Energy Twin",
+    "location": "United Kingdom",
     "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/danielcecil"
-      },
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/your-handle"
-      }
-    ],
-    "now": [
-      "Building Home Energy Twin, a digital twin for home solar + battery",
-      "Open to: interesting problems, odd data, hard customers"
-    ],
-    "location": "United Kingdom"
+      { "label": "GitHub", "url": "https://github.com/danielcecil" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-handle" }
+    ]
   },
   "projects": [
     {
       "title": "Home Energy Twin",
+      "subtitle": "A digital twin of a home's energy use",
       "kind": "community",
       "year": "2026",
-      "summary": "A Home Assistant integration that is a digital twin of your home's energy use, showing what solar and a battery would save before you buy anything.",
-      "role": "Creator & maintainer",
-      "tags": [
-        "Python",
-        "Home Assistant",
-        "Optimisation"
-      ],
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://github.com/danielcecil/ha-energy-twin"
-        }
-      ]
+      "status": "Open source",
+      "challenge": "Quotes for solar and home batteries promise savings nobody can check against their own house, tariff and habits before buying.",
+      "solution": "A Home Assistant integration that runs a virtual battery and array beside the real house, with a dynamic-programming planner for charging, solar use and export.",
+      "result": "Replays a year of real usage to show what solar and a battery would actually have saved, split by component, with payback and NPV.",
+      "tags": ["Python", "Home Assistant", "Optimisation", "Energy"],
+      "links": [{ "label": "Source", "url": "https://github.com/danielcecil/ha-energy-twin" }]
     },
     {
-      "title": "Example public FDE project",
+      "title": "Example Deployment",
+      "subtitle": "Replace with a project you can talk about openly",
       "kind": "fde",
       "year": "2025",
-      "summary": "Replace this with a project you can talk about openly: the problem, what you built on site, and the outcome.",
-      "role": "Forward Deployed Engineer",
-      "tags": [
-        "Python",
-        "Data integration"
-      ],
+      "challenge": "What was broken or missing for the customer, in one or two sentences.",
+      "solution": "What you built on site, and the interesting technical choice you made.",
+      "result": "What changed afterwards: numbers if you have them, otherwise who now uses it.",
+      "tags": ["Python", "Data integration"],
       "links": []
     }
   ]

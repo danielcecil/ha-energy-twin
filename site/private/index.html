@@ -4,28 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0a0b">
   <title>Private work</title>
+  <link rel="preload" href="/fonts/Archivo-100-900.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="private">
-  <div class="wrap">
-    <div class="bar"><a href="/"><b>← Public index</b></a><span>Restricted <span id="year"></span></span></div>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header class="hero solo">
-      <div>
-        <span class="stamp">Confidential</span>
-        <h1>Private <em>work</em></h1>
-        <p class="about">Shared with approved viewers only. Please don't forward or screenshot.</p>
-      </div>
-    </header>
-
-    <div class="idx-head">
-      <h2>Restricted work <span id="count"></span></h2>
-      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a href="/" class="mono me">← Public index</a>
+      <div class="links mono"><span class="pill">Restricted</span></div>
     </div>
-    <ol class="entries" id="grid" aria-live="polite"></ol>
-  </div>
-  <footer class="foot wrap"><span id="foot">Access is logged.</span></footer>
+  </nav>
+
+  <header class="hero small">
+    <div class="wrap">
+      <span class="stamp mono">Clearance granted</span>
+      <h1 class="name" id="name">Private work</h1>
+      <p class="about">You're seeing this because you were invited. Please don't forward or screenshot it.</p>
+    </div>
+    <div class="ghost-run" aria-hidden="true">
+      <div class="track"><span>Restricted — do not forward — </span><span>Restricted — do not forward — </span></div>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+  <main class="work">
+    <div class="wrap">
+      <div class="work-head">
+        <div>
+          <h2>Restricted <span class="count" id="count"></span></h2>
+          <p class="sub">Client and employer work, shared by invitation.</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      </div>
+      <div class="cards" id="grid" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <footer class="foot"><div class="wrap mono"><span>Access is logged.</span><a href="/">← Back to public</a></div></footer>
+
   <script src="/app.js" type="module" data-src="/private/projects.json"></script>
 </body>
 </html>
